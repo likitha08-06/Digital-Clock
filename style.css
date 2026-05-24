@@ -1,0 +1,21 @@
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:black;
+  font-family:Arial;
+}
+
+.clock{
+  text-align:center;
+  color:white;
+}
+
+h2{
+  font-size:60px;
+  background:#222;
+  padding:20px;
+  border-radius:10px;
+}
